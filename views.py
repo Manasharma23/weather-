@@ -2,7 +2,7 @@
 # import requests
 #
 # # Put your real 32-character API key here
-# api_key = "f79b5c25208266f735764a8b2773646b"
+
 #
 # city = input("Enter the name of the city: ")
 # dt_txt=input("Enter the date in MM/DD/YYYY: between the present day to upcoming 5 days: ")
@@ -52,7 +52,7 @@
 # import requests
 #
 # # Put your real 32-character API key here
-# api_key = "5f72f4848a741f177abf3eb1b51489ad"
+
 #
 # city = input("Enter city name: ")
 # print("\n--- Available Dates (Today + 5 Days) ---")
@@ -118,7 +118,7 @@
 #
 # except Exception as e:
 #     print(e)
-# api_key = "5f72f4848a741f177abf3eb1b51489ad"
+
 import datetime
 import os  # Added for accessing system environment variables
 from django.shortcuts import render
